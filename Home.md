@@ -8,3 +8,8 @@ Copy and use at own risk
 After disabling Gatekeeper, it remains open to install from "Anywhere".
 This script will enable Gatekeeper and allow from Appstore and from Identified Developers
 
+
+# **reenable_gatekeeper.sh**
+Sample .bashrc to use vcprompt and customize bash promt
+Using colors and brackets it show current folder, git branch etc...
+
