@@ -13,3 +13,5 @@ This script will enable Gatekeeper and allow from Appstore and from Identified D
 Sample .bashrc to use vcprompt and customize bash promt
 Using colors and brackets it show current folder, git branch etc...
 
+# **vcprompt**
+Version Control for Prompt
